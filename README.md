@@ -1,6 +1,6 @@
 # Deleting speeds from {1,...,N} and adding large ones: the bound 1/N, and two deleted speeds larger than N/2
 
-Pre-release draft of 25 November 2026 (private repository). Author: Vico Bonfioli. License: CC-BY-4.0 (`LICENSE.md`). Not peer reviewed. No DOI yet.
+Public release of the paper draft dated 25 November 2026. Author: Vico Bonfioli. License: CC-BY-4.0 (`LICENSE.md`). Not peer reviewed. DOI (all versions): 10.5281/zenodo.24531024.
 Paper: `paper/paperB.pdf` (source `paper/paperB.tex`). Series on Zenodo: A1 (one-entry values) doi:10.5281/zenodo.24531020, A2 (effective Kravitz lemma) doi:10.5281/zenodo.24531022, B (added speeds) doi:10.5281/zenodo.24531025, Lean sources doi:10.5281/zenodo.24531012; dependency diagram `paper/dependency.pdf`.
 
 ## Abstract
@@ -25,7 +25,7 @@ Numbers are those of the PDF of this version. "Lean" means: the declarations nam
 | Theorem 1.7, Corollary 1.8 | coprime removed speeds `r_1 < r_2` in `(N/2, N]`, any `w_1 != w_2 > N`: not tight (`ML >= 1/N` if each `w_i` is a multiple of one `r_i`) | Lean for `N >= 10` and certificates for `4 <= N <= 9`; Corollary 1.8 by hand |
 | Conjecture T-X | for `gcd > 1`: the tight two-entry sets are exactly the known ones | CONJECTURE (computed for `N <= 254`, not claimed) |
 
-Companions: B is readable alone; it quotes the thresholds 14 and 21 of A1 (not used) and A1 uses B Theorem 1.5 for `N >= 222`. The numbers `A1.x.y`, `A2.x.y` in the PDF refer to the companion drafts, which are not released.
+Companions: B is readable alone; it quotes the thresholds 14 and 21 of A1 (not used) and A1 uses B Theorem 1.5 for `N >= 222`. The numbers `A1.x.y`, `A2.x.y` in the PDF refer to the companion drafts; the companions are public on Zenodo (A1 doi:10.5281/zenodo.24531019, A2 doi:10.5281/zenodo.24531021).
 
 ## Where the evidence is
 
