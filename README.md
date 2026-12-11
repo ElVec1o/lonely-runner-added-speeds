@@ -57,3 +57,12 @@ The mathematical ideas, proofs, computations, Lean code and text of this work we
 ## Prior art and credit
 
 * Goddyn and Wong (tight instances; the acceleration and the numerical criterion), Kravitz (barely lonely runners; the lemmas on one added speed and Theorem 5.1), Liu (the value of the one-deletion set; survey), Zhang (one-entry modifications and tight instances; Lemma 5.3, Question 8.1), Peng (unrefereed record 24363090), Fan and Sun (amended spectrum conjecture), Jain and Kravitz (relative spectra), Giri and Kravitz (structure of spectra), Yi, Gill and Bu (four runners; the height method), Cordella (six and seven speeds), and the unrefereed repository of 1337isnot1337. Full references and the exact attribution of each result are in the papers (sections "Attribution" and "Prior art").
+
+## Citation and licence
+
+CC-BY-4.0, author Vico Bonfioli. Any reuse of this repository or of part of it, including the Lean code and
+adaptations or ports of it, requires attribution in the form given in [`NOTICE.md`](NOTICE.md):
+
+> Vico Bonfioli, *Deleting speeds from {1,...,N} and adding large ones: the bound 1/N, and two deleted speeds larger than N/2*, Zenodo, https://doi.org/10.5281/zenodo.24531024. Source: https://github.com/ElVec1o/lonely-runner-added-speeds.
+
+Anyone who uses or reproves a result stated here is asked to cite it in the same form.
